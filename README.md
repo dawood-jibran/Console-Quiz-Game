@@ -40,6 +40,7 @@ Console-Quiz-Game/
 │   ├── quiz_logs.txt                          # Detailed session audit log
 │   ├── science.txt                            # Science question bank (10 questions)
 │   └── sports.txt                             # Sports question bank (10 questions)
+│   └── computer.txt                             # Computer question bank (10 questions)
 ├── docs/
 │   ├── Console Based Game - Lab Report.docx   # Formatted PF lab report
 │   └── Updated Project PF25.docx              # Project documentation
