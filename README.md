@@ -1,6 +1,8 @@
 # Console Quiz Game (C++)
 
-[Build C++ Console Quiz Game](www.github.com%2Fdawood-jibran%2FConsole-Quiz-Game%2Factions%2Fworkflows%2Fbuild.yml)
+[[https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml/badge.svg]](https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml)
+[https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white]
+[https://img.shields.io/badge/License-MIT-green.svg]
 
 
 
