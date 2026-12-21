@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Compile with g++
-        run: g++ -std=c++17 -Wall -Wextra src/final.cpp -o quiz.exe
+        run: g++ -std=c++17 -Wall -Wextra src/Quiz-Game.cpp -o quiz.exe
