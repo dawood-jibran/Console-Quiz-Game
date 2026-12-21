@@ -1,9 +1,12 @@
 # Console Quiz Game (C++)
 
-[[https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml/badge.svg]](https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml)!
-[https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white]!
-[https://img.shields.io/badge/License-MIT-green.svg]!
-
+<p>
+  <a href="https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml">
+    <img src="https://github.com/dawood-jibran/Console-Quiz-Game/actions/workflows/build.yml/badge.svg" alt="Build C++ Console Quiz Game" />
+  </a>
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++17" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" />
+</p>
 
 
 A timed, menu-driven C++ console quiz game built for the **Programming Fundamentals (PF) Lab** at **FAST-NUCES (Chiniot-Faisalabad Campus)**. It uses standard C++17, parallel arrays, pseudo-random question shuffling, and `fstream` file handling for question banks, high scores, and session logs.
