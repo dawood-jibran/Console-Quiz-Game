@@ -1,6 +1,6 @@
 # Console Quiz Game (C++)
 
-[Build C++ Console Quiz Game](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdawood-jibran%2FConsole-Quiz-Game%2Factions%2Fworkflows%2Fbuild.yml)
+[Build C++ Console Quiz Game](www.github.com%2Fdawood-jibran%2FConsole-Quiz-Game%2Factions%2Fworkflows%2Fbuild.yml)
 
 
 
