@@ -1,0 +1,61 @@
+10
+Which device is used to input data into a computer?
+Monitor
+Keyboard
+Printer
+Speaker
+2
+Which key is used to delete text to the left?
+Enter
+Backspace
+Shift
+Tab
+2
+What does GUI stand for?
+Graphical User Input
+General User Interface
+Graphical User Interface
+Global User Instruction
+3
+What does CPU stand for?
+Central Processing Unit
+Control Processing Unit
+Computer Processing Unit
+Central Program Unit
+1
+What is the brain of the computer?
+Mouse
+Keyboard
+CPU
+Monitor
+3
+Which part of the computer stores permanent instructions?
+RAM
+ROM
+Cache
+Registers
+2
+Which memory is temporary?
+ROM
+SSD
+RAM
+Hard disk
+3
+Which of the following is an output device?
+Mouse
+Scanner
+Monitor
+Keyboard
+3
+What is the smallest unit of data?
+Byte
+Kilobyte
+Bit
+Word
+3
+Which language does a computer directly understand?
+Python
+Binary (Machine Code)
+English
+HTML
+2

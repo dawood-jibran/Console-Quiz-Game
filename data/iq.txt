@@ -10,7 +10,7 @@ Which number comes next? 3, 6, 9, 12, ?
 18
 20
 21
-2
+1
 If ALL BIRDS can fly and a sparrow is a bird, what can it do?
 Swim
 Run

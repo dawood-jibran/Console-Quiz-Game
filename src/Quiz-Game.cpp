@@ -85,9 +85,31 @@ void saveHighScore(const string& name, int marks)
     out << name << " " << marks << endl;
 }
 
-void viewHighScores() 
+void viewHighScores()
 {
     ifstream high("high_scores.txt");
+    if (!high)
+    {
+        cout << "no high scores recorded yet." << endl;
+        return;
+    }
+
+    cout << "===========" << endl;
+    cout << "HIGH SCORES" << endl;
+    cout << "===========" << endl;
+
+    string line;
+    int rank = 1;
+    while (getline(high, line))
+    {
+        if (!line.empty())
+        {
+            cout << rank++ << ". " << line << endl;
+        }
+    }
+
+    if (rank == 1)
+        cout << "no high scores recorded yet." << endl;
 }
 
 void runQuiz(int total, int level, const string& fileName) 
